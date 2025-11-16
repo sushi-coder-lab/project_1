@@ -1,0 +1,170 @@
+/* ===== Global Styles ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f8;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ===== Header Section ===== */
+.header {
+  background-color: #0d6efd;
+  color: white;
+  text-align: center;
+  padding: 20px 10px;
+}
+
+.header h1 {
+  margin-bottom: 10px;
+  font-size: 2rem;
+}
+
+/* ===== Navigation ===== */
+.navigation ul {
+  list-style: none;                /* nav bullets हटे */
+  display: flex;
+  flex-direction: none;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  background-color: aquamarine;
+}
+
+.navigation ul li {
+  margin: 0;
+  padding: 0;
+}
+
+.navigation a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  padding: 8px 14px;
+  border-radius: 5px;
+  transition: background-color 0.25s ease, color 0.25s ease;
+  display: inline-block;           /* hit area बढ़ेगा */
+}
+
+.navigation a:hover,
+.navigation a:focus {
+  background-color: white;
+  color: #0d6efd;
+  outline: none;
+}
+
+.navigation a:focus-visible {
+  outline: 3px solid rgba(255,255,255,0.6);
+  outline-offset: 3px;
+}
+
+/* ===== Section Styling ===== */
+section {
+  padding: 30px 20px;
+  background-color: white;
+  margin: 20px auto;
+  max-width: 900px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+section h2 {
+  color: #0d6efd;
+  margin-bottom: 10px;
+  border-bottom: 2px solid #0d6efd;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+/* ===== Paragraphs and Images ===== */
+section p {
+  margin-top: 10px;
+  text-align: justify;
+}
+
+section img {
+  display: block;
+  margin: 20px auto;
+  width: 100%;
+  max-width: 400px;
+  border-radius: 10px;
+}
+
+/* =========== Table Styling =========== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: left;
+}
+
+th {
+  background-color: #0d6efd;
+  color: white;
+}
+
+/* =============== Hobbies / Content Lists (scoped) ==========
+   scoped so it doesn't affect the navigation list */
+section ul {
+  list-style: square inside;
+  margin-top: 10px;
+  line-height: 1.8;
+}
+
+/* ========== Footer ================*/
+footer {
+  background-color: #0d6efd;
+  color: white;
+  text-align: center;
+  padding: 30px 10px;
+}
+
+footer h2 {
+  font-size: 1.5rem;
+  margin-bottom: 5px;
+}
+
+footer img {
+  width: 60px;
+  margin: 10px;
+  border-radius: 50%;
+}
+
+footer p {
+  font-size: 0.9rem;
+  margin: 5px 0;
+}
+
+/* ========= Responsive Design=============  */
+@media (max-width: 768px) {
+  .navigation ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  section {
+    margin: 15px;
+    padding: 20px;
+  }
+
+  footer img {
+    width: 45px;
+  }
+
+  .header h1 {
+    font-size: 1.6rem;
+  }
+}
