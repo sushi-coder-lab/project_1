@@ -1,170 +1,264 @@
-/* ===== Global Styles ===== */
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+/*------------header---------------*/
+
+.header{
+    background-color: rgb(207, 196, 196);
+}
+.menu{
+    background-color: rgb(208, 189, 162);
+    display: flex;
+    justify-content: space-between;
+    padding: 2px 20px;
 }
 
-body {
-  font-family: Arial, sans-serif;
-  background-color: #f4f6f8;
-  color: #333;
-  line-height: 1.6;
+.m {
+    padding: 20px;
+
+
 }
 
-/* ===== Header Section ===== */
-.header {
-  background-color: #0d6efd;
-  color: white;
-  text-align: center;
-  padding: 20px 10px;
+
+.navigation ul{
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
 }
 
-.header h1 {
-  margin-bottom: 10px;
-  font-size: 2rem;
+.navigation ul li a{
+    text-decoration: none;
+    color: rgb(33, 15, 197);
 }
 
-/* ===== Navigation ===== */
-.navigation ul {
-  list-style: none;                /* nav bullets हटे */
+.manage {
+  background-color: rgb(218, 222, 230);
   display: flex;
-  flex-direction: none;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 15px;
+  justify-content: space-between;
   align-items: center;
-  margin: 0;
-  padding: 0;
-  background-color: aquamarine;
+  gap: 40px;
+  padding: 30px;
+  text-align: left;
+}  
+
+.manage img {
+  height: 400px;
+  width: auto;
 }
 
-.navigation ul li {
-  margin: 0;
-  padding: 0;
+.h3 {
+    text-align: center;
+    font-size: 35px;
+    color: blueviolet;
+    font-style: italic;
+    margin: 20px;
 }
 
-.navigation a {
-  text-decoration: none;
-  color: white;
-  font-weight: bold;
-  padding: 8px 14px;
-  border-radius: 5px;
-  transition: background-color 0.25s ease, color 0.25s ease;
-  display: inline-block;           /* hit area बढ़ेगा */
+/*---------------main--------------*/
+
+.int {
+    border: 1px solid rgb(252, 251, 251);
+    border-radius: 20px;
+    margin: 20px;
+    padding: 10px;
 }
 
-.navigation a:hover,
-.navigation a:focus {
-  background-color: white;
-  color: #0d6efd;
-  outline: none;
+.vivek{
+    border: 1px solid rgb(252, 249, 249);
+    border-radius: 20px;
+    padding: 10px;
+    display: flex;
+    flex-wrap: wrap;
+}
+.vivek img {
+    height: 300px;
+    width: auto;
+} 
+
+.vivek table {
+    padding-top: 90px;
 }
 
-.navigation a:focus-visible {
-  outline: 3px solid rgba(255,255,255,0.6);
-  outline-offset: 3px;
-}
 
-/* ===== Section Styling ===== */
-section {
-  padding: 30px 20px;
-  background-color: white;
-  margin: 20px auto;
-  max-width: 900px;
-  border-radius: 10px;
-  box-shadow: 0 0 10px rgba(0,0,0,0.1);
-}
-
-section h2 {
-  color: #0d6efd;
-  margin-bottom: 10px;
-  border-bottom: 2px solid #0d6efd;
-  display: inline-block;
-  padding-bottom: 5px;
-}
-
-/* ===== Paragraphs and Images ===== */
-section p {
-  margin-top: 10px;
-  text-align: justify;
-}
-
-section img {
-  display: block;
-  margin: 20px auto;
-  width: 100%;
-  max-width: 400px;
-  border-radius: 10px;
-}
-
-/* =========== Table Styling =========== */
-table {
-  width: 100%;
+.vivek table {
+  width: 60%;
   border-collapse: collapse;
-  margin-top: 15px;
+  margin-top: 50px;
+  margin-left: 40px;
 }
 
-th, td {
+.vivek table th,
+.vivek table td {
   border: 1px solid #ccc;
   padding: 10px;
+}
+
+.vivek table th {
+  background: #f2f2f2;
   text-align: left;
 }
 
-th {
-  background-color: #0d6efd;
-  color: white;
+.vikky{
+    border: 2px solid rgb(250, 251, 249);
+    border-radius: 20px;
+    margin: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 60px;
+
 }
 
-/* =============== Hobbies / Content Lists (scoped) ==========
-   scoped so it doesn't affect the navigation list */
-section ul {
-  list-style: square inside;
-  margin-top: 10px;
-  line-height: 1.8;
+
+.vikky img {
+    height: 250px;
 }
 
-/* ========== Footer ================*/
-footer {
-  background-color: #0d6efd;
-  color: white;
-  text-align: center;
-  padding: 30px 10px;
+.xyz{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
 }
 
-footer h2 {
-  font-size: 1.5rem;
-  margin-bottom: 5px;
+.vikky h2{
+    text-align: center;
 }
 
-footer img {
-  width: 60px;
-  margin: 10px;
-  border-radius: 50%;
+.last {
+    border: 1px solid rgb(251, 249, 249);
+    border-radius: 20px;
+    padding: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
 }
 
-footer p {
-  font-size: 0.9rem;
-  margin: 5px 0;
+.last img {
+    width: 100%;
+    height: auto;
+    display: block;
 }
 
-/* ========= Responsive Design=============  */
+.last > div {
+    flex: 1;
+}
+/*-----------------skills-------------------*/
+.skill {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 80px;
+  margin: 20px;
+  padding: 30px;
+  border: 2px rgb(222, 218, 226);
+  border-radius: 20px;
+}
+
+.skill img {
+  height: 300px;
+  width: 400px;
+  border-radius: 10px;
+}
+
+
+.skill ul {
+  margin-left: 20px;
+  padding: 30px;
+}
+/*-----------------project---------------------*/
+.project {
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin: 30px;
+    padding: 2px;
+    border-radius: 20px;
+
+}
+
+.project img {
+    height: 200px;
+    width: 300px;
+    border: 1px solid rgb(228, 222, 222);
+    border-radius: 20px;
+
+}
+
+.project p {
+    text-align: center;
+}
+
+.h3 {
+    text-align: center;
+    font-size: 40px;
+    color: blueviolet;
+    font-style: italic;
+    margin: 20px;
+}
+
+
+
+
+/*--------------footer------------*/
+
+.footer {
+    display: flex;
+    gap: 50px;
+    flex-wrap: wrap;
+    background: linear-gradient(to top left, rgb(113, 180, 113), rgb(164, 117, 117));
+    padding: 20px;
+    padding-left: 70px;
+    margin-top: 30px;
+}
+
+.i {
+    display: flex;
+    gap: 30px;
+    text-align: center;
+    padding-top: 70px;
+}
+
+.i img {
+    height: 30px;
+    border-radius: 50%;
+
+}
+
 @media (max-width: 768px) {
-  .navigation ul {
+
+  .manage,
+  .vivek,
+  .vikky,
+  .skill,
+  .project,
+  .footer {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .manage img,
+  .vivek img,
+  .vikky img,
+  .skill img,
+  .project img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  .vivek table {
+    width: 100%;
+    margin-left: 0;
+    margin-top: 20px;
+  }
+
+  .menu {
+    padding: 10px;
     flex-direction: column;
     gap: 10px;
+    text-align: center;
   }
 
-  section {
-    margin: 15px;
-    padding: 20px;
-  }
-
-  footer img {
-    width: 45px;
-  }
-
-  .header h1 {
-    font-size: 1.6rem;
+  .skill,
+  .project,
+  .footer {
+    gap: 20px;
+    padding: 10px;
   }
 }

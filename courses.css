@@ -1,0 +1,141 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*-------------------header-----------------*/
+
+.menu {
+    background-color: rgb(208, 189, 162);
+    display: flex;
+    justify-content: space-between;
+    padding: 14px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.navigation ul{
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.navigation ul li a{
+    text-decoration: none;
+    color: rgb(33, 15, 197);
+}
+
+.one{
+    display: flex;
+    align-items: center;
+    padding: 30px;
+    background-color: rgb(218, 222, 230);
+}
+
+.one img {
+    height: 300px;
+    margin: 50px;
+}
+
+/*----------------main----------------*/
+
+.main {
+    border:2px ;
+    border-radius: 20px;
+    margin: 20px;
+    padding: 40px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.main h3 {
+    width: 100%;
+    text-align: center;
+    font-size: 40px;
+    font-style: italic; 
+    color: #436f96;         
+    margin-bottom: 15px; 
+}
+
+
+.link {
+    padding: 80px;
+}
+
+.link ul {
+    list-style: none;
+    padding: 20px;
+
+}
+
+.link ul li a {
+        text-decoration: none;
+    color: rgb(19, 19, 20);
+    padding: 20px;
+}
+
+/*-------------footer-----------------*/
+
+.footer {
+    display: flex;
+    gap: 50px;
+    flex-wrap: wrap;
+    border: 2px solid green;
+    background: linear-gradient(to top left, rgb(113, 180, 113), rgb(164, 117, 117));
+    padding: 20px;
+    padding-left: 70px;
+    margin-top: 30px;
+}
+
+.i {
+    display: flex;
+    gap: 30px;
+    text-align: center;
+    padding-top: 70px;
+}
+
+.i img {
+    height: 30px;
+    border-radius: 50%;
+
+}
+
+@media (max-width: 768px) {
+
+  .menu, .one, .main, .footer {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .one img {
+    width: 100%;
+    height: auto;
+    margin: 20px 0;
+  }
+
+  .main {
+    padding: 20px;
+    gap: 20px;
+  }
+
+  .main h3 {
+    font-size: 28px;
+  }
+
+  .link {
+    padding: 20px;
+  }
+
+  .footer {
+    padding-left: 20px;
+    gap: 20px;
+  }
+
+  .i {
+    justify-content: center;
+    padding-top: 20px;
+  }
+}

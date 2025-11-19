@@ -1,0 +1,136 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* --------------Header------------------- */
+
+.header {
+    background: #e0e0e0;
+}
+
+.nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    padding: 15px 40px 15px 15px;
+}
+
+.menu{
+    background-color: rgb(208, 189, 162);
+    display: flex;
+    list-style: none;
+    justify-content: space-between;
+    flex-wrap: wrap;
+
+}
+
+.nav ul li a {
+    text-decoration: none;
+    color: blue;
+}
+
+.m {
+    padding: 15px 40px;
+}
+
+
+/*-----------------------main------------------------*/
+
+
+.intro {
+    text-align: center;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    padding-left: 250px;
+
+}
+
+.text {
+    padding-top: 100px;
+}
+
+.intro img {
+    height: 200px;
+    margin-top: 20px;
+    padding-right: 100px;
+}
+
+/* ------------------Grades Table ----------------*/
+
+.grades {
+    padding: 30px;
+}
+
+.h3 {
+    text-align: center;
+    font-size: 40px;
+    color: blueviolet;
+    font-style: italic;
+    margin: 20px;
+}
+
+.grades table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.grades th, .grades td {
+    padding: 12px;
+    border: 1px solid #ccc;
+    text-align: center;
+}
+
+/* ---------------Footer ------------------*/
+
+.footer {
+    display: flex;
+    gap: 50px;
+    flex-wrap: wrap;
+    border: 2px solid green;
+    background: linear-gradient(to top left, rgb(113, 180, 113), rgb(164, 117, 117));
+    padding: 20px;
+    padding-left: 70px;
+    margin-top: 30px;
+}
+
+.i {
+    display: flex;
+    gap: 30px;
+    text-align: center;
+    padding-top: 70px;
+}
+
+.i img {
+    height: 30px;
+    border-radius: 50%;
+
+}
+
+@media (max-width: 768px) {
+
+  .menu, .nav ul, .intro, .footer {
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+    padding: 10px;
+  }
+
+  .intro img {
+    width: 100%;
+    height: auto;
+    margin: 20px 0;
+  }
+
+  .grades table {
+    width: 100%;
+    font-size: 14px;
+  }
+
+  .i {
+    justify-content: center;
+    padding-top: 20px;
+  }
+}
